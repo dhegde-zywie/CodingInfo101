@@ -162,9 +162,27 @@ public class Main {
 	}
 	
 
-  
-  
 
+If Statement Example: 
+
+int age = 12;
+
+if (age >= 18){
+System.out.println("You are an Adult");
+} 
+else if (age < 18) { 
+System.out.println("You are a Child");
+} else if (age == 1) { 
+	== used for Exact Value 
+} else (age < 0) { 
+The Else statement is there to execute if Nothing else above is True 
+You can add as many Else If Statements as You want 
+	} 
+
+String Example: if (name.isEmpty()) { 
+	System.out.println("There is no name entered");
+
+	
 
 
 
